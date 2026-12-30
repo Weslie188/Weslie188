@@ -2,14 +2,14 @@
 
 <p align="center">
   <a href="https://portfolio-omega-fawn-u6aj0tbudd.vercel.app/#project"><img src="img/nav-project.png" width="145" alt="Project"></a>
+  <a href="https://portfolio-omega-fawn-u6aj0tbudd.vercel.app/#experience"><img src="img/nav-experience.png" width="145" alt="Experience"></a>
   <a href="https://portfolio-omega-fawn-u6aj0tbudd.vercel.app/#skills"><img src="img/nav-skills.png" width="145" alt="Skills"></a>
-  <a href="https://portfolio-omega-fawn-u6aj0tbudd.vercel.app/#about"><img src="img/nav-about.png" width="145" alt="About"></a>
   <a href="https://portfolio-omega-fawn-u6aj0tbudd.vercel.app/#contact"><img src="img/nav-contact.png" width="145" alt="Contact"></a>
 </p>
 
 Hi, I'm Weslie, a final-year Data Science student at Universitas Bunda Mulia and a former Data Scientist Intern at Bareksa. I build AI prototypes for video, audio, and text.
 
-<h3><a href="https://portfolio-omega-fawn-u6aj0tbudd.vercel.app/#about"><img src="img/head-publications.png" height="40" alt="Publications"></a></h3>
+<h3><a href="https://portfolio-omega-fawn-u6aj0tbudd.vercel.app/#project"><img src="img/head-publications.png" height="40" alt="Publications"></a></h3>
 
 - **Telecom churn prediction using tree-based algorithms: a comparative analysis.** Co-author. *International Journal of Advances in Applied Sciences*, vol. 15, no. 4, 2026. [Read paper](https://doi.org/10.11591/ijaas.v15.i4.pp1621-1630)
 - **Hate speech detection (undergraduate thesis).** A hybrid IndoBERT-GAT model for X conversations. Paper accepted in INTI Nusa Mandiri Journal (Sinta 3). [See the code](https://github.com/Weslie188/hate-speech-indobert-gat)
